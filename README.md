@@ -8,7 +8,6 @@ A starter template for creating new GitHub repositories pre-configured with agen
 - **[`ANTIGRAVITY.md`](ANTIGRAVITY.md)** — Quick reference of commonly used Antigravity slash commands.
 - **[`CLAUDE.md`](CLAUDE.md)** — Points Claude Code to `AGENTS.md`.
 - **[`CUSTOM_AGENTS.md`](CUSTOM_AGENTS.md)** — Repository-specific agent instructions.
-- **[`.github/workflows/jules-pr-review.yml`](.github/workflows/jules-pr-review.yml)** — Automated code review on pull request open and update events using Jules PR Reviewer.
 
 ## Repository Setup & Security Hardening
 
@@ -25,12 +24,6 @@ git push
 ```
 
 To receive future `AGENTS.md` updates as automated PRs, add your repository to [`subscribers.txt`](https://github.com/ianbunag/template/blob/main/subscribers.txt) in the template repository (see the [workflows README](.github/workflows/README.md) for details).
-
-### 2. Repository Secrets
-
-Navigate to **Settings > Security and quality> Secrets and variables > Actions > Repository secrets**:
-
-- Add `JULES_API_KEY` to enable automatic AI code reviews on pull requests.
 
 ## Optional Security Hardening
 
